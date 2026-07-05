@@ -5,7 +5,7 @@ Welcome to my personal portfolio website! This portfolio showcases my skills, pr
 
 ## 🚀 Live Website
 
-🔗 **Portfolio:** https://your-username.github.io/portfolio/
+🔗 **Portfolio:** https://github.com/yashvi-chaudhary/yashvi-portfolio/blob/main/Screen%20Recording%202026-07-05%20150248.mp4
 
 ## 👋 About
 
@@ -28,21 +28,17 @@ Hi, I'm **Yashvi Chaudhary**, a Computer Science student passionate about techno
 * CSS3
 * JavaScript
 
-## 📸 Preview
-
-Add a screenshot or GIF of your portfolio here.
 
 ## 📂 Featured Projects
 
-* AI Crop & Soil Monitoring (Bhumiputra)
 * 60 Days Claude Challenge Projects
 * Java Projects
 * Python Projects
 
 ## 📬 Connect with Me
 
-* GitHub: https://github.com/your-username
-* LinkedIn: https://www.linkedin.com/in/your-linkedin-profile
+* GitHub: https://github.com/yashvi-chaudhary
+* LinkedIn: www.linkedin.com/in/yashvi-chaudhary-1b72222a2
 
 ---
 
